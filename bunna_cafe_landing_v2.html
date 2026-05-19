@@ -1,0 +1,643 @@
+
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+.lp {
+  font-family: 'Josefin Sans', sans-serif;
+  background: #f5ede6;
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #f5ede6;
+  border-bottom: 1.5px solid #e8a99a;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+.nav-links {
+  display: flex;
+  gap: 1.8rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #7a3f3a;
+  text-transform: lowercase;
+  letter-spacing: 0.5px;
+}
+.nav-cta {
+  background: #7dbfad;
+  color: #1a4a40;
+  border: none;
+  padding: 0.55rem 1.3rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Josefin Sans', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 520px;
+}
+.hero-left {
+  background: #e8746a;
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero-tag {
+  background: #7dbfad;
+  color: #1a4a40;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  display: inline-block;
+  width: fit-content;
+  text-transform: lowercase;
+  letter-spacing: 1.5px;
+}
+.hero-title {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #fde8e5;
+  line-height: 0.92;
+  margin-top: 1.2rem;
+  letter-spacing: -3px;
+}
+.hero-title em {
+  color: #fff;
+  font-style: normal;
+  display: block;
+}
+.hero-sub {
+  font-size: 0.85rem;
+  color: #fde8e5;
+  margin-top: 1.2rem;
+  max-width: 300px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+.hero-btn-group { display: flex; gap: 0.8rem; margin-top: 2rem; }
+.btn-primary {
+  background: #1a1a1a;
+  color: #f5ede6;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Josefin Sans', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+.btn-outline {
+  background: transparent;
+  color: #fde8e5;
+  border: 1.5px solid #fde8e5;
+  padding: 0.8rem 1.6rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: 'Josefin Sans', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+.hero-right {
+  background: #a8d4c8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.capsule-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 240px;
+}
+.capsule {
+  width: 100%;
+  aspect-ratio: 1/2.4;
+  border-radius: 50px 50px 35px 35px;
+}
+.c1{background:#e8746a} .c2{background:#7dbfad} .c3{background:#f5e06e}
+.c4{background:#fde8e5} .c5{background:#b8d9f0}
+.hero-right-label {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #1a4a40;
+  text-align: right;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+
+/* TICKER */
+.ticker {
+  background: #1a1a1a;
+  color: #f5ede6;
+  padding: 0.75rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ticker-inner {
+  display: inline-flex;
+  gap: 2.5rem;
+  animation: tick 20s linear infinite;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: lowercase;
+}
+@keyframes tick { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+.tdot { color: #e8746a; }
+
+/* STATS */
+.stats {
+  background: #f5e8e0;
+  padding: 3.5rem 2rem;
+}
+.stats-header {
+  margin-bottom: 2rem;
+}
+.section-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: #e8746a;
+  margin-bottom: 0.6rem;
+}
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -1px;
+  line-height: 1.05;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: #e8a99a;
+  border: 1px solid #e8a99a;
+  margin-top: 2rem;
+}
+.stat-card {
+  background: #f5ede6;
+  padding: 1.8rem 1.2rem;
+  text-align: center;
+}
+.stat-num {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #e8746a;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.72rem;
+  color: #7a3f3a;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+.stat-source {
+  font-size: 0.6rem;
+  color: #b89090;
+  margin-top: 0.4rem;
+  letter-spacing: 0.5px;
+}
+.cafecore-strip {
+  margin-top: 1.5px;
+  background: #1a1a1a;
+  padding: 1.5rem 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.cafecore-label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #7dbfad;
+  letter-spacing: -1px;
+}
+.cafecore-text {
+  font-size: 0.78rem;
+  color: #a0a09a;
+  line-height: 1.5;
+  max-width: 460px;
+  letter-spacing: 0.3px;
+}
+.cafecore-text strong { color: #f5ede6; font-weight: 700; }
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.features-text {
+  background: #f5ede6;
+  padding: 3rem 2.5rem;
+}
+.feat-list { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 1.5rem; }
+.feat-item { display: flex; gap: 1rem; align-items: flex-start; }
+.feat-icon {
+  width: 34px;
+  height: 34px;
+  background: #e8746a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.feat-icon i { color: #fde8e5; font-size: 17px; }
+.feat-tit { font-size: 0.88rem; font-weight: 700; color: #1a1a1a; letter-spacing: 0.3px; }
+.feat-sub { font-size: 0.76rem; color: #7a3f3a; line-height: 1.5; margin-top: 0.2rem; letter-spacing: 0.2px; }
+.features-visual {
+  background: #7dbfad;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  position: relative;
+  min-height: 400px;
+  overflow: hidden;
+}
+.big-bg-text {
+  font-size: 6rem;
+  font-weight: 700;
+  color: #1a4a40;
+  line-height: 0.85;
+  letter-spacing: -4px;
+  opacity: 0.18;
+  position: absolute;
+  top: 1rem;
+  left: 1.2rem;
+}
+.comp-badge {
+  background: #1a1a1a;
+  color: #f5ede6;
+  padding: 1.2rem 1.4rem;
+  position: relative;
+  z-index: 2;
+}
+.comp-badge-title { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 0.4rem; }
+.comp-badge-sub { font-size: 0.73rem; color: #a8d4c8; line-height: 1.5; letter-spacing: 0.3px; }
+
+/* COMPOSTAR */
+.compostar {
+  background: #f5ede6;
+  padding: 3.5rem 2rem;
+}
+.compostar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: #e8a99a;
+  border: 1px solid #e8a99a;
+  margin-top: 2rem;
+}
+.compost-step {
+  background: #f5ede6;
+  padding: 1.8rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.compost-num {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #e8a99a;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+.compost-icon-wrap {
+  width: 40px;
+  height: 40px;
+  background: #7dbfad;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.compost-icon-wrap i { color: #1a4a40; font-size: 20px; }
+.compost-tit { font-size: 0.9rem; font-weight: 700; color: #1a1a1a; letter-spacing: 0.2px; }
+.compost-desc { font-size: 0.75rem; color: #7a3f3a; line-height: 1.5; letter-spacing: 0.2px; }
+.compost-note {
+  margin-top: 1.5rem;
+  background: #7dbfad;
+  padding: 1rem 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.compost-note i { color: #1a4a40; font-size: 20px; flex-shrink: 0; }
+.compost-note-text { font-size: 0.78rem; color: #1a4a40; font-weight: 700; line-height: 1.5; letter-spacing: 0.3px; }
+
+/* MANIFESTO */
+.manifesto {
+  background: #e8746a;
+  padding: 4.5rem 2.5rem;
+  text-align: center;
+}
+.manifesto-quote {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.0;
+  letter-spacing: -1.5px;
+  max-width: 580px;
+  margin: 0 auto;
+}
+.manifesto-sub {
+  font-size: 0.85rem;
+  color: #fde8e5;
+  margin-top: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.manifesto-cta {
+  margin-top: 2rem;
+  background: #fff;
+  color: #e8746a;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Josefin Sans', sans-serif;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+
+/* ECO STRIP */
+.eco-strip {
+  background: #1a1a1a;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  text-align: center;
+}
+.eco-item { padding: 1.2rem; border-right: 0.5px solid #2e2e2e; }
+.eco-item:last-child { border-right: none; }
+.eco-item i { font-size: 22px; color: #7dbfad; }
+.eco-item-text { font-size: 0.72rem; color: #a0a09a; margin-top: 0.5rem; line-height: 1.4; font-weight: 400; letter-spacing: 0.3px; }
+
+/* FOOTER */
+.footer {
+  background: #f5ede6;
+  padding: 1.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1.5px solid #e8a99a;
+}
+.footer-logo-img { height: 28px; width: auto; }
+.footer-text { font-size: 0.7rem; color: #7a3f3a; letter-spacing: 0.3px; }
+</style>
+
+<div class="lp">
+
+  <!-- NAV -->
+  <nav class="nav">
+    <img class="nav-logo-img" src="/mnt/user-data/uploads/logo_bunna.png" alt="bunna! café">
+    <div class="nav-links">
+      <span>cápsulas</span>
+      <span>sostenibilidad</span>
+      <span>compostar</span>
+      <span>nosotros</span>
+    </div>
+    <button class="nav-cta">comprar →</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div>
+        <div class="hero-tag">100% compostable · compatible nespresso®</div>
+        <div class="hero-title">café<em>sin</em>culpa.</div>
+        <p class="hero-sub">cápsulas de origen etiopía compatibles con nespresso®. porque respetar la tierra no significa renunciar a tu ritual de cada mañana.</p>
+        <div class="hero-btn-group">
+          <button class="btn-primary">descúbrelo →</button>
+          <button class="btn-outline">cómo compostar</button>
+        </div>
+      </div>
+      <div style="font-size:0.68rem; color:#fde8e5; margin-top:2rem; font-weight:400; text-transform:lowercase; letter-spacing:1px;">
+        café molido de tueste natural · origen jimma, etiopía · 10 cápsulas/caja
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="capsule-grid">
+        <div class="capsule c1"></div>
+        <div class="capsule c2"></div>
+        <div class="capsule c3"></div>
+        <div class="capsule c4"></div>
+        <div class="capsule c5"></div>
+        <div class="capsule c2"></div>
+        <div class="capsule c3"></div>
+        <div class="capsule c1"></div>
+        <div class="capsule c5"></div>
+        <div class="capsule c4"></div>
+      </div>
+      <div class="hero-right-label">10 cápsulas<br>por caja</div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-inner">
+      <span>café de origen etiopía</span><span class="tdot">·</span>
+      <span>100% compostable</span><span class="tdot">·</span>
+      <span>compatible nespresso®</span><span class="tdot">·</span>
+      <span>certificado fsc</span><span class="tdot">·</span>
+      <span>cultivo sostenible</span><span class="tdot">·</span>
+      <span>comercio justo</span><span class="tdot">·</span>
+      <span>rd 1055/2022</span><span class="tdot">·</span>
+      <span>café de origen etiopía</span><span class="tdot">·</span>
+      <span>100% compostable</span><span class="tdot">·</span>
+      <span>compatible nespresso®</span><span class="tdot">·</span>
+      <span>certificado fsc</span><span class="tdot">·</span>
+      <span>cultivo sostenible</span><span class="tdot">·</span>
+      <span>comercio justo</span><span class="tdot">·</span>
+      <span>rd 1055/2022</span><span class="tdot">·</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats-header">
+      <div class="section-tag">el café en españa</div>
+      <div class="section-title">los números que nos<br>dan la razón.</div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">70%</div>
+        <div class="stat-label">de los hogares españoles tienen máquina de cápsulas</div>
+        <div class="stat-source">fuente: elespañol.com</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">65%</div>
+        <div class="stat-label">de personas entre 25 y 39 años tomaron café el día anterior</div>
+        <div class="stat-source">fuente: national coffee data trends</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">90%</div>
+        <div class="stat-label">de las cápsulas se venden en el canal de alimentación</div>
+        <div class="stat-source">fuente: asociacioncafe.com</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">80%</div>
+        <div class="stat-label">de las decisiones de compra están influenciadas por el contenido visual</div>
+        <div class="stat-source">fuente: snapsproducciones.com</div>
+      </div>
+    </div>
+    <div class="cafecore-strip">
+      <div class="cafecore-label">#cafecore</div>
+      <div class="cafecore-text">
+        Pinterest identificó el <strong>cafecore</strong> como una de las tendencias de 2024: la experiencia de la cafetería trasladada al hogar, con máquinas, accesorios y objetos curados. <strong>Tu packaging no es un envase. Es decoración.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="features-text">
+      <div class="section-tag">por qué bunna!</div>
+      <div class="section-title">buen café.<br>buena conciencia.</div>
+      <div class="feat-list">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="ti ti-leaf" aria-hidden="true"></i></div>
+          <div>
+            <div class="feat-tit">cápsula 100% compostable</div>
+            <div class="feat-sub">sin microplásticos, sin residuos. devuélvela a la tierra una vez usada. certificación fsc incluida.</div>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+          <div>
+            <div class="feat-tit">origen trazado: jimma, etiopía</div>
+            <div class="feat-sub">el país que inventó el café. recolectado en condiciones justas para los agricultores. trazabilidad total vía qr.</div>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon"><i class="ti ti-bolt" aria-hidden="true"></i></div>
+          <div>
+            <div class="feat-tit">compatible con nespresso®</div>
+            <div class="feat-sub">mismo ritual, distinto impacto. no necesitas cambiar nada en tu rutina.</div>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon"><i class="ti ti-box" aria-hidden="true"></i></div>
+          <div>
+            <div class="feat-tit">packaging que no se tira</div>
+            <div class="feat-sub">la caja se transforma en expositor para tus cápsulas. una segunda vida real, no un claim vacío.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="features-visual">
+      <div class="big-bg-text">COM<br>POST<br>ABLE</div>
+      <div class="comp-badge">
+        <div class="comp-badge-title">¿te atreves a descubrirlo?</div>
+        <div class="comp-badge-sub">tu máquina de siempre. café de verdad. packaging que se exhibe, no que se esconde.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPOSTAR -->
+  <section class="compostar">
+    <div class="section-tag">guía de compostaje</div>
+    <div class="section-title">así de fácil es cerrar<br>el ciclo.</div>
+    <div class="compostar-grid">
+      <div class="compost-step">
+        <div class="compost-num">01</div>
+        <div class="compost-icon-wrap"><i class="ti ti-coffee" aria-hidden="true"></i></div>
+        <div class="compost-tit">usa tu cápsula</div>
+        <div class="compost-desc">prepara tu café como siempre en tu máquina nespresso®. el proceso no cambia en nada.</div>
+      </div>
+      <div class="compost-step">
+        <div class="compost-num">02</div>
+        <div class="compost-icon-wrap"><i class="ti ti-temperature" aria-hidden="true"></i></div>
+        <div class="compost-tit">deja enfriar</div>
+        <div class="compost-desc">espera a que la cápsula usada se enfríe. no necesitas abrirla ni retirar el poso de café.</div>
+      </div>
+      <div class="compost-step">
+        <div class="compost-num">03</div>
+        <div class="compost-icon-wrap"><i class="ti ti-recycle" aria-hidden="true"></i></div>
+        <div class="compost-tit">al compost o contenedor marrón</div>
+        <div class="compost-desc">deposítala entera en tu compostador doméstico o en el contenedor de residuos orgánicos (marrón).</div>
+      </div>
+      <div class="compost-step">
+        <div class="compost-num">04</div>
+        <div class="compost-icon-wrap"><i class="ti ti-plant" aria-hidden="true"></i></div>
+        <div class="compost-tit">vuelve a la tierra</div>
+        <div class="compost-desc">en pocas semanas la cápsula se descompone por completo. cero residuos, cero culpa.</div>
+      </div>
+    </div>
+    <div class="compost-note">
+      <i class="ti ti-info-circle" aria-hidden="true"></i>
+      <div class="compost-note-text">la caja también es compostable · certificación fsc · fabricada en una sola lámina &lt; a3 para minimizar residuos de producción · cumple rd 1055/2022 (&lt;50% vacío)</div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto">
+    <div class="manifesto-quote">"en bunna! respetamos la tierra y a las personas."</div>
+    <p class="manifesto-sub">café de origen · cultivo sostenible · recolección ética · packaging que no se esconde</p>
+    <button class="manifesto-cta">conoce nuestra historia →</button>
+  </section>
+
+  <!-- ECO STRIP -->
+  <div class="eco-strip">
+    <div class="eco-item">
+      <i class="ti ti-recycle" aria-hidden="true"></i>
+      <div class="eco-item-text">100% compostable al final de su vida</div>
+    </div>
+    <div class="eco-item">
+      <i class="ti ti-trees" aria-hidden="true"></i>
+      <div class="eco-item-text">packaging certificado fsc</div>
+    </div>
+    <div class="eco-item">
+      <i class="ti ti-heart-handshake" aria-hidden="true"></i>
+      <div class="eco-item-text">comercio justo con agricultores</div>
+    </div>
+    <div class="eco-item">
+      <i class="ti ti-shield-check" aria-hidden="true"></i>
+      <div class="eco-item-text">cumple rd 1055/2022</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <img class="footer-logo-img" src="/mnt/user-data/uploads/logo_bunna.png" alt="bunna! café">
+    <div class="footer-text">www.bunnacafe.es · +34 952 93 18 52</div>
+    <div class="footer-text">© 2024 bunna café, s.l.</div>
+  </footer>
+
+</div>
